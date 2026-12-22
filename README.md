@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @JusticeChaudhari
 - 👀 I’m interested in Web Development and Embedded Systems
-- 🌱 I’m currently learning backend web development
 - 💞️ I’m looking to collaborate on open source projects
 - 📫 How to reach me : mail : sarthakchaudhari401@gmail.com
 - 😄 Pronouns: he/him
